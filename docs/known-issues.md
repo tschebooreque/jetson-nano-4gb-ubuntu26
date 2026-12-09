@@ -1,7 +1,7 @@
 # Known issues
 
 - **eMMC build:** tested on the Auvidea JN30D with P3448-0002 FAB 401 only.
-  The flash kit refuses other SKUs and FABs. Its messages are currently in Russian.
+  The flash kit refuses other SKUs and FABs.
 - **Very first SD start without a monitor:** tested on eMMC only. On SD, later starts without
   a monitor followed by plugging HDMI in are tested.
 - **One specific bench monitor on B01:** an older display-setup script picks 2560×1440 at 59.96 Hz

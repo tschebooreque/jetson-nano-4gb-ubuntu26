@@ -49,8 +49,8 @@ sha256sum -c SHA256SUMS
 
 | File | SHA256 (unpacked) |
 |---|---|
-| `jetson-nano-sd26-oobe-1.1.img` (14.5 GB) | `644b3fe020517dd128888e55704cfba4cefb584e54540e879c09d0087a68704b` |
-| `emmc26-oobe-1.1-flash-kit.tar.zst` (2.7 GB) | `bc575dd25be036d9f851db1b58562729392b11ef4c4e903db31a9034267ad850` |
+| `jetson-nano-sd26-oobe-1.1.img` (14.5 GB) | `633508daedd72869616ecc10ae097aab3b721c98f933f680015f956696702d85` |
+| `emmc26-oobe-1.1-flash-kit.tar.zst` (2.7 GB) | `e1f978df514359d6edb6643daf4a5900a075a7dcbf43f79439aa7185322b2ffd` |
 
 ## Install
 

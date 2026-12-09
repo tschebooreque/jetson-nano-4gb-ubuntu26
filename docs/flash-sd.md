@@ -29,7 +29,7 @@ Optional read-back check (the image is 14,464,057,344 bytes):
 
 ```bash
 sudo head -c 14464057344 /dev/sdX | sha256sum
-# expected: 644b3fe020517dd128888e55704cfba4cefb584e54540e879c09d0087a68704b
+# expected: 633508daedd72869616ecc10ae097aab3b721c98f933f680015f956696702d85
 ```
 
 ## 3. First start

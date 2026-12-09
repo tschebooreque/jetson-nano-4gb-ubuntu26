@@ -50,4 +50,3 @@ sudo python3 tools/flasher.py flash --profile emmc26 --expect-uid 0x<UID-from-pr
 Writing takes about six minutes. When it reports `eMMC flash complete`, the Nano restarts by itself
 into Ubuntu 26.04 and the setup wizard is ready, with or without a monitor.
 
-> The flasher's progress messages are currently in Russian; an English version is planned.
