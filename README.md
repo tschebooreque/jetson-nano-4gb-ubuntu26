@@ -32,9 +32,11 @@ Two builds are available:
 - A first-boot setup wizard in XFCE: you create your own user; on SD you choose whether to grow the system to the whole card
 - GPU and CUDA working, checked automatically at every start; `jtop` included
 - Works **with or without a monitor**: plug HDMI in at any time and the screen comes on
-- **4K monitors**: 3840×2160 at 60 Hz (new in 1.1)
-- Automatic return to Ubuntu 26.04 after a power cut; after three failed starts the board
-  stays in a diagnostic Ubuntu 18.04 text console that tells you why
+- **A safety net:** the original Ubuntu 18.04 stays on the card or eMMC as a diagnostic system.
+  If Ubuntu 26.04 cannot start, the board retries by itself; after three failed starts in a row it
+  stops in the 18.04 text console, shows the reason, and one command takes you back to 26.04.
+  A power cut on its own is not a failure: the board simply starts 26.04 again.
+  [How the fallback works](docs/how-it-works.md#fallback-to-the-diagnostic-system)
 - SD build only: an optional, experimental CPU overclock profile (up to 2.0 GHz), off by default
 
 ## Download
