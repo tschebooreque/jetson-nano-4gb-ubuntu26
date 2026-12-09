@@ -110,7 +110,7 @@ See [NOTICE.md](NOTICE.md).
 ## Support
 
 If this brought your Nano back to life, you can
-[buy me a coffee](https://buymeacoffee.com/tschebooreque). Thank you!
+[buy me a coffee](https://buymeacoffee.com/tschebooreque) <3
 
 ## Trademarks
 
