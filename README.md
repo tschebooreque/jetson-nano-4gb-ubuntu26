@@ -10,9 +10,9 @@ giving a much-loved board a fresh, long-term-supported desktop.
 While tidying up, I came across a couple of Jetson Nanos and wanted to put them to work in my
 home lab. It turned out there was no current Ubuntu for them. Now there is.
 
-I really like these boards. What I like most is that the module is not tied to its carrier:
-move it to a carrier with an NVMe slot, such as the Auvidea JN30D, and it becomes faster
-beyond recognition. (Running the system from NVMe is not part of this release yet.)
+I really like these boards. And the best part: you can take the Nano module out and put it on
+another board with an NVMe slot, such as the Auvidea JN30D. With an SSD it feels like a
+different machine. (Running the system from NVMe is not part of this release yet.)
 
 ## Builds
 
