@@ -1,0 +1,14 @@
+Release 1.1: HDMI framebuffer 16 MiB -> 40 MiB, so 4K monitors get 3840x2160.
+Applies to port/patches/jp5/tegra210-p3448-0000-p3449-0000-b00-r35.dts in both
+the SD and eMMC packages (the bridge builds the 5.10 device tree from it at
+every start).
+
+--- a/tegra210-p3448-0000-p3449-0000-b00-r35.dts
++++ b/tegra210-p3448-0000-p3449-0000-b00-r35.dts
+@@ &{/host1x/dc@54200000} @@
+ 	power-domain-names = "disa", "sor", "dpaux";
+-	nvidia,fbmem-size = <0x1000000>;
++	/* Release 1.1: 40 MiB (kernel default) so 4K monitors get 3840x2160;
++	 * behind the SMMU the buffer does not come from the CMA area. */
++	nvidia,fbmem-size = <0x2800000>;
+ };

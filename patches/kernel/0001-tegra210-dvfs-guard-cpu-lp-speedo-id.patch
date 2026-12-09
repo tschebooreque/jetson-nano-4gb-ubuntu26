@@ -1,0 +1,24 @@
+From: Jetson Nano Ubuntu 26.04 project
+Subject: [PATCH] soc/tegra210-dvfs: guard the CPU LP speedo ID index
+
+cpu_lp_max_freq[] has six entries (speedo IDs 0-5). Modules with a higher
+CPU speedo ID (a P3448-0002 rev. M.0 reports 9) indexed past the table, so
+CPU DVFS failed to probe, nvgpu did not bind and X found no screen. Fall back
+to entry 0, as already done for an out-of-range process ID.
+
+---
+ nvidia/drivers/soc/tegra/tegra210-dvfs.c | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+--- a/nvidia/drivers/soc/tegra/tegra210-dvfs.c
++++ b/nvidia/drivers/soc/tegra/tegra210-dvfs.c
+@@ -1527,7 +1527,8 @@
+ 	if (cpu_lp_speedo_id >= ARRAY_SIZE(cpu_lp_max_freq))
+ #else
+ 	if (cpu_lp_process_id < 1 ||
+-		cpu_lp_process_id >= ARRAY_SIZE(cpu_lp_max_freq))
++		cpu_lp_process_id >= ARRAY_SIZE(cpu_lp_max_freq) ||
++		(unsigned int)cpu_lp_speedo_id >= ARRAY_SIZE(cpu_lp_max_freq))
+ #endif
+ 		max_freq = cpu_lp_max_freq[0];
+ 	else

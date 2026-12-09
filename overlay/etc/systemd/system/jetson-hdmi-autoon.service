@@ -1,0 +1,7 @@
+[Unit]
+Description=Turn on HDMI output after hotplug (headless start)
+After=display-manager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/jetson-hdmi-autoon

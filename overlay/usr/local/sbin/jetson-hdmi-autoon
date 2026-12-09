@@ -1,0 +1,34 @@
+#!/bin/bash
+# jetson-hdmi-autoon: turn the screen on after an HDMI hotplug.
+# An X server that started without a monitor (headless) sees the output as
+# "connected" when the cable is plugged in, but does not set a mode by itself:
+# the screen stays dark. Started by a udev rule on the extcon event (through
+# systemd); for a few seconds it checks the state and runs xrandr --auto only
+# if no output is active.
+# A mode may already be set and the screen still be dark: after 10 minutes
+# without a monitor X switches DPMS off, and plugging the cable in does not
+# wake it. So a connected output is always woken: xset dpms force on.
+# (Published copy: same logic as in the release images, comments in English.)
+export DISPLAY=:0 XAUTHORITY=/var/run/lightdm/root/:0
+tries=${HDMI_AUTOON_TRIES:-8}
+for ((i = 0; i < tries; i++)); do
+    sleep 1
+    out=$(xrandr --current 2>/dev/null) || continue
+    if grep -qE '^[^ ]+ connected (primary )?[0-9]+x[0-9]+\+' <<<"$out"; then
+        xset s reset; xset dpms force on
+        logger -t jetson-hdmi-autoon "output already has a mode: screen woken (dpms force on)"
+        exit 0
+    fi
+    name=$(awk '$2 == "connected" { print $1; exit }' <<<"$out")
+    [[ -n $name ]] || continue
+    if xrandr --output "$name" --auto; then
+        xset s reset; xset dpms force on
+        logger -t jetson-hdmi-autoon "output $name was connected without a mode: xrandr --auto"
+        # Board-specific timing, the same as at graphical startup.
+        timing=${HDMI_AUTOON_TIMING:-/usr/local/lib/jetson-display/monitor-timing}
+        if [[ -x $timing ]]; then "$timing" || :; fi
+        exit 0
+    fi
+    logger -t jetson-hdmi-autoon "xrandr --auto on $name failed"
+done
+exit 0

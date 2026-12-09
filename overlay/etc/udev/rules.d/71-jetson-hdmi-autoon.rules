@@ -1,0 +1,3 @@
+# HDMI hotplug on the Jetson Nano: tegradc reports it through extcon
+# (disp-state). The handler itself decides whether the screen needs turning on.
+ACTION=="change", SUBSYSTEM=="extcon", ENV{NAME}=="extcon:disp-state", RUN+="/usr/bin/systemctl --no-block start jetson-hdmi-autoon.service"
