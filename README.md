@@ -85,9 +85,14 @@ Details: [docs/how-it-works.md](docs/how-it-works.md), including
 
 ## Acknowledgements
 
-Thanks to [Qengineering](https://github.com/Qengineering) for their Jetson Nano overclocking work in
-[Jover](https://github.com/Qengineering/Jover) (GPL-2.0): the additional CPU frequency points of the
-optional SD overclock profile follow it.
+- This project builds on [igsova](https://github.com/igsova)'s
+  [jetson-nano-ubuntu-26](https://github.com/igsova/jetson-nano-ubuntu-26) (MIT), which ported
+  NVIDIA's JetPack 5 Linux 5.10 kernel to the Jetson Nano; our kernel is based on its patches.
+- [OE4T linux-tegra-5.10](https://github.com/OE4T/linux-tegra-5.10): NVIDIA's Jetson Linux 5.10
+  kernel sources, which those patches apply to.
+- [Qengineering](https://github.com/Qengineering), for their Jetson Nano overclocking work in
+  [Jover](https://github.com/Qengineering/Jover) (GPL-2.0): the additional CPU frequency points of
+  the optional SD overclock profile follow it.
 
 ## Contributing
 

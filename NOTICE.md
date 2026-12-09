@@ -23,3 +23,39 @@ each under its own licence, among others:
 NVIDIA, Jetson and CUDA are trademarks of NVIDIA Corporation. Ubuntu is a trademark of
 Canonical Ltd. Auvidea is a trademark of Auvidea GmbH. This project is independent and not
 affiliated with or endorsed by any of them.
+
+## jetson-nano-ubuntu-26 (igsova)
+
+The Linux 5.10 kernel in the release images is built with the Jetson Nano port patches of
+[jetson-nano-ubuntu-26](https://github.com/igsova/jetson-nano-ubuntu-26), and the device-tree
+patch in `patches/dts/` applies to its device-tree source. That project is licensed as follows:
+
+```
+MIT License
+
+Copyright (c) 2026 igsova
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+Exception: everything under patches/ is licensed under the GNU General Public
+License, version 2 only (GPL-2.0-only), the licence of the Linux kernel those
+patches and device trees modify. See patches/LICENSE.
+```
