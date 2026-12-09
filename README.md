@@ -76,9 +76,15 @@ an image file on the same storage. Details: [docs/how-it-works.md](docs/how-it-w
 - [How it works](docs/how-it-works.md)
 - [Patches and scripts in this repository](docs/sources.md)
 
-## Licences and credits
+## Contributing
 
-This repository's own scripts and documentation: licence to be decided (see [NOTICE.md](NOTICE.md)).
+Bug reports, test results from other boards and pull requests are welcome, see
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+This repository's scripts, patches and documentation are licensed under the
+[GNU General Public License v2.0](LICENSE). Improvements to them stay open for everyone.
 The release images contain software under many licences, including the Linux kernel (GPL-2.0),
 Ubuntu packages, and NVIDIA Jetson Linux (L4T) components under the NVIDIA Software License.
 See [NOTICE.md](NOTICE.md).

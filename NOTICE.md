@@ -2,9 +2,10 @@
 
 ## This repository
 
-Scripts, patches and documentation in this repository were written for this project.
-Licence: **to be decided** before the first public release. Kernel patches are intended to be
-offered under GPL-2.0, like the code they modify.
+Scripts, patches and documentation in this repository were written for this project and are
+licensed under the **GNU General Public License, version 2** (GPL-2.0-only), see [LICENSE](LICENSE).
+Kernel patches are GPL-2.0 like the code they modify. Contributions are accepted under the same
+licence.
 
 ## Release images
 
