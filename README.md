@@ -2,8 +2,20 @@
 
 **Long live the Nanos.**
 
-Ubuntu 26.04 LTS with an XFCE desktop for the original NVIDIA Jetson Nano 4GB:
-a current Ubuntu with years of updates ahead, on a board that still has plenty to give.
+Ubuntu 26.04 LTS with an XFCE desktop for the original NVIDIA Jetson Nano 4GB,
+giving a much-loved board a fresh, long-term-supported desktop.
+
+## Why this exists
+
+While tidying up, I came across a couple of Jetson Nanos and wanted to put them to work in my
+home lab. It turned out there was no current Ubuntu for them. Now there is.
+
+I really like these boards. What I like most is that the module is not tied to its carrier:
+move it to a carrier with an NVMe slot, such as the Auvidea JN30D, and it becomes faster
+beyond recognition. (Running the system from NVMe is not part of this release yet.)
+
+## Builds
+
 Two builds are available:
 
 | Build | Board | Medium |
