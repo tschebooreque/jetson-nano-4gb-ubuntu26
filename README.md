@@ -89,5 +89,12 @@ The release images contain software under many licences, including the Linux ker
 Ubuntu packages, and NVIDIA Jetson Linux (L4T) components under the NVIDIA Software License.
 See [NOTICE.md](NOTICE.md).
 
+## Support
+
+If this brought your Nano back to life, you can
+[buy me a coffee](https://buymeacoffee.com/tschebooreque). Thank you!
+
+## Trademarks
+
 Jetson and NVIDIA are trademarks of NVIDIA Corporation. Ubuntu is a trademark of Canonical Ltd.
 This project is not affiliated with or endorsed by NVIDIA, Canonical or Auvidea.
