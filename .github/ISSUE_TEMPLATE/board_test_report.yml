@@ -1,0 +1,54 @@
+name: Board test report
+description: Tell us how a release works on your board, including "it just works".
+labels: [test-report]
+body:
+  - type: dropdown
+    id: build
+    attributes:
+      label: Build
+      options:
+        - SD card (sd26-oobe)
+        - eMMC (emmc26-oobe)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Release version
+      placeholder: "1.1"
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Board or carrier
+      description: Developer Kit revision (A02 or B01) or the carrier board name.
+      placeholder: "Developer Kit B01 / Auvidea JN30D / ..."
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module
+      description: Part number (P3448-0000 SD or P3448-0002 eMMC) and hardware revision if known.
+      placeholder: "P3448-0002, FAB 401"
+  - type: input
+    id: monitor
+    attributes:
+      label: Monitor
+      description: Model and resolution, and whether it was connected at power-on.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: What worked
+      options:
+        - label: First start reached the setup wizard
+        - label: Start without a monitor, then plugging HDMI in showed the screen
+        - label: GPU / CUDA (jtop shows the GPU working)
+        - label: Power cut, then the board returned to Ubuntu 26.04 by itself
+        - label: 4K monitor at 3840x2160
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else worth knowing (power supply, cooling, storage, problems seen).

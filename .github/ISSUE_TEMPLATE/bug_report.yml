@@ -1,0 +1,58 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please remove anything private (network addresses, user names) from logs before posting.
+  - type: dropdown
+    id: build
+    attributes:
+      label: Build
+      options:
+        - SD card (sd26-oobe)
+        - eMMC (emmc26-oobe)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Release version
+      placeholder: "1.1"
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Board or carrier
+      description: Developer Kit revision (A02 or B01) or the carrier board name.
+      placeholder: "Developer Kit B01 / Auvidea JN30D / ..."
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module
+      description: Part number (P3448-0000 SD or P3448-0002 eMMC) and hardware revision if known.
+      placeholder: "P3448-0002, FAB 401"
+  - type: input
+    id: monitor
+    attributes:
+      label: Monitor
+      description: Model and resolution, and whether it was connected at power-on.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, step by step, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        If the board starts: `sudo jetson-os status`, `journalctl -b --no-pager`,
+        and for display problems `xrandr --verbose` and `sudo dmesg | grep -i tegradc`.
+        If it does not reach the desktop: serial console output (115200 baud).
+      render: text
