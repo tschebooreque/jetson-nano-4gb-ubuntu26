@@ -2,8 +2,9 @@
 
 **Long live the Nanos.**
 
-Ubuntu 26.04 LTS with an XFCE desktop for the original NVIDIA Jetson Nano 4GB,
-a board whose official software stopped at Ubuntu 18.04. Two builds are available:
+Ubuntu 26.04 LTS with an XFCE desktop for the original NVIDIA Jetson Nano 4GB:
+a current Ubuntu with years of updates ahead, on a board that still has plenty to give.
+Two builds are available:
 
 | Build | Board | Medium |
 |---|---|---|
