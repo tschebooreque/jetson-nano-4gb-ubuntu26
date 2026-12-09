@@ -54,7 +54,8 @@ Release files are on the [GitHub release page](../../releases), with a `SHA256SU
 
 ## Install
 
-- **SD card:** write the image to a card of 16 GB or more → [docs/flash-sd.md](docs/flash-sd.md)
+- **SD card:** write the image to a card of 16 GB or more (32 GB+ recommended; choose Expand in
+  the setup wizard to use the whole card) → [docs/flash-sd.md](docs/flash-sd.md)
 - **eMMC:** flash from an x86_64 Linux PC over USB in Force Recovery mode → [docs/flash-emmc.md](docs/flash-emmc.md)
 
 Then connect Ethernet (optional) and a monitor (optional), and power on. The first start takes a

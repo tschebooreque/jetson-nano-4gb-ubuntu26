@@ -1,7 +1,8 @@
 # Writing the SD card image
 
 Board: Jetson Nano Developer Kit (P3449-0000, A02 or B01) with the 4GB SD module (P3448-0000).
-Card: 16 GB or larger. A fast card (A1/A2, U3) makes the desktop noticeably faster.
+Card: 16 GB or larger; 32 GB or more recommended. Choose **Expand** in the setup wizard to use
+the whole card. A fast card (A1/A2, U3) makes the desktop noticeably faster.
 
 ## 1. Download and check
 
