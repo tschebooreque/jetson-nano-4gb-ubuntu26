@@ -83,6 +83,12 @@ Details: [docs/how-it-works.md](docs/how-it-works.md), including
 - [How it works](docs/how-it-works.md)
 - [Patches and scripts in this repository](docs/sources.md)
 
+## Acknowledgements
+
+Thanks to [Qengineering](https://github.com/Qengineering) for their Jetson Nano overclocking work in
+[Jover](https://github.com/Qengineering/Jover) (GPL-2.0): the additional CPU frequency points of the
+optional SD overclock profile follow it.
+
 ## Contributing
 
 Bug reports, test results from other boards and pull requests are welcome, see
