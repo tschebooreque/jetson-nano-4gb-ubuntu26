@@ -39,18 +39,18 @@ Two builds are available:
 
 ## Download
 
-Release files are attached to the [GitHub release](../../releases) as parts under 2 GB.
-Join them and check the checksums before use:
+Release files are on the [GitHub release page](../../releases), with a `SHA256SUMS` file.
 
-```bash
-cat jetson-nano-sd26-oobe-1.1.img.xz.part-* > jetson-nano-sd26-oobe-1.1.img.xz
-sha256sum -c SHA256SUMS
-```
+| Download | Size | Contains |
+|---|---|---|
+| `jetson-nano-sd26-oobe-1.1.img.xz` | 1.3 GB | SD card image (14.5 GB unpacked) |
+| `emmc26-oobe-1.1-flash-kit.tar.zst.part-00`, `part-01` | 2.7 GB | eMMC flash kit, in two parts (GitHub limits files to 2 GB) |
 
-| File | SHA256 (unpacked) |
+| File | SHA256 |
 |---|---|
-| `jetson-nano-sd26-oobe-1.1.img` (14.5 GB) | `633508daedd72869616ecc10ae097aab3b721c98f933f680015f956696702d85` |
-| `emmc26-oobe-1.1-flash-kit.tar.zst` (2.7 GB) | `e1f978df514359d6edb6643daf4a5900a075a7dcbf43f79439aa7185322b2ffd` |
+| `jetson-nano-sd26-oobe-1.1.img.xz` | `1358f40b4088449756d550276de9fdc37eb84920e5fed4b08606e93abf74e6a4` |
+| `jetson-nano-sd26-oobe-1.1.img` (unpacked) | `633508daedd72869616ecc10ae097aab3b721c98f933f680015f956696702d85` |
+| `emmc26-oobe-1.1-flash-kit.tar.zst` (joined) | `e1f978df514359d6edb6643daf4a5900a075a7dcbf43f79439aa7185322b2ffd` |
 
 ## Install
 

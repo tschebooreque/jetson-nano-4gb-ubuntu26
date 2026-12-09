@@ -5,10 +5,9 @@ Card: 16 GB or larger. A fast card (A1/A2, U3) makes the desktop noticeably fast
 
 ## 1. Download and check
 
-Download all `jetson-nano-sd26-oobe-1.1.img.xz.part-*` files and `SHA256SUMS` from the release, then:
+Download `jetson-nano-sd26-oobe-1.1.img.xz` and `SHA256SUMS` from the release, then:
 
 ```bash
-cat jetson-nano-sd26-oobe-1.1.img.xz.part-* > jetson-nano-sd26-oobe-1.1.img.xz
 sha256sum -c SHA256SUMS --ignore-missing
 ```
 

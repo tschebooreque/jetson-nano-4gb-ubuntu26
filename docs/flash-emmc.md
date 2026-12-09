@@ -17,6 +17,7 @@ to install the NVIDIA SDK Manager.
 ## 1. Download, check and unpack
 
 ```bash
+sha256sum -c SHA256SUMS --ignore-missing
 cat emmc26-oobe-1.1-flash-kit.tar.zst.part-* > emmc26-oobe-1.1-flash-kit.tar.zst
 sha256sum -c SHA256SUMS --ignore-missing
 tar --zstd -xf emmc26-oobe-1.1-flash-kit.tar.zst
