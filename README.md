@@ -32,11 +32,9 @@ Two builds are available:
 - A first-boot setup wizard in XFCE: you create your own user; on SD you choose whether to grow the system to the whole card
 - GPU and CUDA working, checked automatically at every start; `jtop` included
 - Works **with or without a monitor**: plug HDMI in at any time and the screen comes on
-- **A safety net:** the original Ubuntu 18.04 stays on the card or eMMC as a diagnostic system.
-  If Ubuntu 26.04 cannot start, the board retries by itself; after three failed starts in a row it
-  stops in the 18.04 text console, shows the reason, and one command takes you back to 26.04.
-  A power cut on its own is not a failure: the board simply starts 26.04 again.
-  [How the fallback works](docs/how-it-works.md#fallback-to-the-diagnostic-system)
+- **Safe start:** if Ubuntu 26.04 fails to start, the board falls back to a diagnostic Ubuntu 18.04
+  console that shows the reason instead of hanging; after a normal power cut it simply returns to
+  26.04 on its own ([how it works](#how-it-works))
 - SD build only: an optional, experimental CPU overclock profile (up to 2.0 GHz), off by default
 
 ## Download
@@ -68,7 +66,13 @@ the setup wizard appears.
 The Nano's bootloader cannot start a modern kernel directly without rewriting its boot flash.
 Instead, every start goes through the original Ubuntu 18.04 (L4T R32) stage, which builds a device
 tree for this exact board and hands over to a Linux 5.10 kernel with `kexec`. Ubuntu 26.04 runs from
-an image file on the same storage. Details: [docs/how-it-works.md](docs/how-it-works.md).
+an image file on the same storage.
+
+The 18.04 stage is also the safety net. It checks the 26.04 package and file system before every
+start and retries a failed start by itself. After three failed starts in a row it stays in the
+18.04 text console with the reason on screen; `sudo jetson-os 26 --reboot` tries 26.04 again.
+Details: [docs/how-it-works.md](docs/how-it-works.md), including
+[the fallback](docs/how-it-works.md#fallback-to-the-diagnostic-system).
 
 ## Documentation
 
