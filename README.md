@@ -16,12 +16,23 @@ different machine. (Running the system from NVMe is not part of this release yet
 
 ## Builds
 
-Two builds are available:
+Three builds are available:
 
 | Build | Board | Medium |
 |---|---|---|
 | `sd26-oobe-1.1` | Jetson Nano Developer Kit (P3449, revisions A02 and B01) with the 4GB SD module P3448-0000 | microSD card |
+| `sd26-network-1.1` | The same Developer Kits, ready for headless use over the network (no setup wizard) | microSD card |
 | `emmc26-oobe-1.1` | Jetson Nano 4GB production module P3448-0002 (eMMC) on an Auvidea JN30D carrier | on-module eMMC |
+
+### Network edition (headless SD)
+
+[`sd26-network-1.1`](../../releases/tag/v1.1-network) needs no keyboard or monitor: write the card,
+connect Ethernet and power, find the board's address in your router and log in with
+`ssh nvidia@<address>`. It grows to the whole card by itself after the first start, and every card
+gets its own SSH host keys.
+
+**Default login: `nvidia` / `nvidia`.** Change the password with `passwd` right after the first
+login, and do not expose SSH to the internet before that.
 
 > **Status:** community project, tested on a small number of boards (see [Testing](docs/testing.md)).
 > Use it at your own risk. Nothing here writes to the module's QSPI boot flash or eFuses.
